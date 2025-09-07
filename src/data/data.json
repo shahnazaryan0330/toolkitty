@@ -1,0 +1,367 @@
+{
+    "icons": [
+        {
+            "label": "Lucide",
+            "url": "https://lucide.dev/",
+            "icon": "/icons/lucide.svg",
+            "alt": {
+                "desc": "open-source SVG icon library",
+                "tags": [
+                    "lucide",
+                    "icons",
+                    "svg",
+                    "openSource",
+                    "UI",
+                    "UX",
+                    "Design",
+                    "React",
+                    "Vue",
+                    "Svelte"
+                ]
+            }
+        },
+        {
+            "label": "Tabler",
+            "url": "https://tabler.io/icons",
+            "icon": "/icons/tabler.svg",
+            "alt": {
+                "desc": "Open-source MIT-licensed SVG icon set with a clean outline style",
+                "tags": [
+                    "tabler",
+                    "icons",
+                    "svg",
+                    "openSource",
+                    "MIT",
+                    "outline",
+                    "UI"
+                ]
+            }
+        },
+        {
+            "label": "Remix icon",
+            "url": "https://remixicon.com/",
+            "icon": "/icons/remixicon.svg",
+            "alt": {
+                "desc": "Open-source system icon library for designers and developers",
+                "tags": [
+                    "remixicon",
+                    "icons",
+                    "svg",
+                    "openSource",
+                    "system",
+                    "ui"
+                ]
+            }
+        },
+        {
+            "label": "Material Icons",
+            "url": "https://fonts.google.com/icons",
+            "icon": "/icons/material-icons.svg",
+            "alt": {
+                "desc": "Google Material Symbols & Icons",
+                "tags": [
+                    "material",
+                    "icons",
+                    "google",
+                    "symbols",
+                    "ui",
+                    "design"
+                ]
+            }
+        },
+        {
+            "label": "Heroicons",
+            "url": "https://heroicons.com/",
+            "icon": "/icons/heroicons.svg",
+            "alt": {
+                "desc": "Free MIT-licensed SVG icons by Tailwind Labs",
+                "tags": [
+                    "heroicons",
+                    "icons",
+                    "svg",
+                    "tailwind",
+                    "ui"
+                ]
+            }
+        },
+        {
+            "label": "Icons8",
+            "url": "https://icons8.com/",
+            "icon": "/icons/icons8.svg",
+            "alt": {
+                "desc": "Icon packs, illustrations, photos, and more",
+                "tags": [
+                    "icons8",
+                    "icons",
+                    "illustrations",
+                    "assets",
+                    "ui"
+                ]
+            }
+        },
+        {
+            "label": "Simple Icons",
+            "url": "https://simpleicons.org/",
+            "icon": "/icons/simpleicons.svg",
+            "alt": {
+                "desc": "SVG icons for popular brands",
+                "tags": [
+                    "simpleicons",
+                    "brand",
+                    "icons",
+                    "svg"
+                ]
+            }
+        },
+        {
+            "label": "IcoMoon",
+            "url": "https://icomoon.io/",
+            "icon": "/icons/icomoon.svg",
+            "alt": {
+                "desc": "Icon packs and custom icon fonts",
+                "tags": [
+                    "icomoon",
+                    "icons",
+                    "font",
+                    "svg",
+                    "generator"
+                ]
+            }
+        }
+    ],
+    "browsers": [
+        {
+            "label": "Responsively App",
+            "url": "https://responsively.app/",
+            "icon": "/icons/responsively-app.svg",
+            "alt": {
+                "desc": "Dev tool to preview and sync interactions across multiple device viewports",
+                "tags": [
+                    "responsive",
+                    "multiViewport",
+                    "preview",
+                    "webdev",
+                    "devTools",
+                    "openSource"
+                ]
+            }
+        }
+    ],
+    "documentations": [
+        {
+            "label": "MDN Web Docs",
+            "url": "https://developer.mozilla.org/",
+            "icon": "/icons/mdn.svg",
+            "alt": {
+                "desc": "Canonical web platform documentation",
+                "tags": [
+                    "mdn",
+                    "docs",
+                    "html",
+                    "css",
+                    "javascript",
+                    "web"
+                ]
+            }
+        },
+        {
+            "label": "DevDocs",
+            "url": "https://devdocs.io/",
+            "icon": false,
+            "alt": {
+                "desc": "Fast, offline-capable API documentation browser",
+                "tags": [
+                    "devdocs",
+                    "api",
+                    "docs",
+                    "offline"
+                ]
+            }
+        },
+        {
+            "label": "Google Developers",
+            "url": "https://developers.google.com/",
+            "icon": false,
+            "alt": {
+                "desc": "Developer guides, APIs, and tools from Google",
+                "tags": [
+                    "google",
+                    "developers",
+                    "api",
+                    "docs"
+                ]
+            }
+        }
+    ],
+    "practics": [
+        {
+            "label": "LeetCode",
+            "url": "https://leetcode.com/",
+            "icon": "/icons/leetcode.svg",
+            "alt": {
+                "desc": "Coding interview problems & contests",
+                "tags": [
+                    "leetcode",
+                    "algorithms",
+                    "dsa",
+                    "interview",
+                    "practice"
+                ]
+            }
+        },
+        {
+            "label": "HackerRank",
+            "url": "https://www.hackerrank.com/dashboard",
+            "icon": "/icons/hackerrank.svg",
+            "alt": {
+                "desc": "Coding challenges and skill certifications",
+                "tags": [
+                    "hackerrank",
+                    "challenges",
+                    "dsa",
+                    "certification"
+                ]
+            }
+        },
+        {
+            "label": "Advent of Code",
+            "url": "https://adventofcode.com/",
+            "icon": "/icons/adventofcode.svg",
+            "alt": {
+                "desc": "Annual programming puzzles in December",
+                "tags": [
+                    "adventofcode",
+                    "puzzles",
+                    "algorithms"
+                ]
+            }
+        },
+        {
+            "label": "Codewars",
+            "url": "https://www.codewars.com/",
+            "icon": "/icons/codewars.svg",
+            "alt": {
+                "desc": "Kata-style coding exercises",
+                "tags": [
+                    "codewars",
+                    "kata",
+                    "practice",
+                    "algorithms"
+                ]
+            }
+        }
+    ],
+    "util": [
+        {
+            "label": "Regex101",
+            "url": "https://regex101.com/",
+            "icon": false,
+            "alt": {
+                "desc": "Online regex tester and debugger",
+                "tags": [
+                    "regex",
+                    "tester",
+                    "debugger",
+                    "pcRE"
+                ]
+            }
+        },
+        {
+            "label": "crontab.guru",
+            "url": "https://crontab.guru/",
+            "icon": false,
+            "alt": {
+                "desc": "Cron expression editor and explainer",
+                "tags": [
+                    "cron",
+                    "scheduler",
+                    "crontab"
+                ]
+            }
+        },
+        {
+            "label": "Can I use",
+            "url": "https://caniuse.com/",
+            "icon": false,
+            "alt": {
+                "desc": "Browser support tables for web features",
+                "tags": [
+                    "compatibility",
+                    "browsers",
+                    "features",
+                    "support"
+                ]
+            }
+        }
+    ],
+    "virusScan": [
+        {
+            "label": "Emsisoft",
+            "url": "https://www.emsisoft.com/en/",
+            "icon": "/icons/emsisoft.svg",
+            "alt": {
+                "desc": "Security tools and malware removal",
+                "tags": [
+                    "emsisoft",
+                    "antivirus",
+                    "malware",
+                    "security"
+                ]
+            }
+        },
+        {
+            "label": "Kaspersky Virus Removal Tool",
+            "url": "https://www.kaspersky.com/downloads/free-virus-removal-tool",
+            "icon": "/icons/kaspersky.svg",
+            "alt": {
+                "desc": "Free on-demand virus removal tool",
+                "tags": [
+                    "kaspersky",
+                    "virus removal",
+                    "tool"
+                ]
+            }
+        },
+        {
+            "label": "Dr.Web CureIt!",
+            "url": "https://free.drweb.ru/",
+            "icon": "/icons/drweb.svg",
+            "alt": {
+                "desc": "Free utility for curing infected PCs",
+                "tags": [
+                    "drweb",
+                    "cureit",
+                    "antivirus",
+                    "malware"
+                ]
+            }
+        },
+        {
+            "label": "Sophos Virus Removal Tool",
+            "url": "https://www.sophos.com/en-us/free-tools/virus-removal-tool",
+            "icon": "/icons/sophos.svg",
+            "alt": {
+                "desc": "On-demand scanning & cleanup",
+                "tags": [
+                    "sophos",
+                    "virus removal",
+                    "scanner"
+                ]
+            }
+        },
+        {
+            "label": "Malwarebytes AdwCleaner",
+            "url": "https://www.malwarebytes.com/adwcleaner",
+            "icon": "/icons/malwarebytes.svg",
+            "alt": {
+                "desc": "Adware/PUP removal utility by Malwarebytes",
+                "tags": [
+                    "malwarebytes",
+                    "adwcleaner",
+                    "adware",
+                    "pup"
+                ]
+            }
+        }
+    ]
+}
